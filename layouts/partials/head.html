@@ -1,0 +1,11 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}{{ site.Title }}: your training log, on your own server{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+<meta property="og:title" content="{{ if .IsHome }}Fedisport{{ else }}{{ .Title }} · Fedisport{{ end }}">
+<meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+<meta property="og:image" content="{{ "img/hero-desktop.webp" | absURL }}">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="{{ "img/mark.svg" | relURL }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ "img/mark-512.png" | relURL }}">
+{{ $css := resources.Get "css/site.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">

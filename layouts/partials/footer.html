@@ -1,0 +1,23 @@
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand" href="{{ "/" | relURL }}"><img src="{{ "img/mark.svg" | relURL }}" alt="" width="24" height="24"><span>fedisport</span></a>
+      <p class="muted">Free software (MIT). Your training log, on your own server.</p>
+    </div>
+    <nav aria-label="Fedisport"><strong>Fedisport</strong>
+      <a href="{{ "servers/" | relURL }}">Servers</a>
+      <a href="{{ "why-careful/" | relURL }}">Why we start slowly</a>
+      <a href="{{ "faq/" | relURL }}">FAQ</a>
+    </nav>
+    <nav aria-label="Build"><strong>Build</strong>
+      <a href="{{ "run-a-server/" | relURL }}">Run a server</a>
+      <a href="{{ site.Params.docs }}">Documentation</a>
+      <a href="{{ site.Params.source }}" rel="noopener">Source code</a>
+    </nav>
+    <nav aria-label="Talk"><strong>Talk</strong>
+      <a href="{{ site.Params.discord }}" rel="noopener">Discord</a>
+      {{ with site.Params.donate }}<a href="{{ . }}" rel="noopener">Donate</a>{{ end }}
+      <a href="{{ "privacy/" | relURL }}">Privacy</a>
+    </nav>
+  </div>
+</footer>

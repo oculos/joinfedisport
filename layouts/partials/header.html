@@ -1,0 +1,13 @@
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="{{ "/" | relURL }}"><img src="{{ "img/mark.svg" | relURL }}" alt="" width="28" height="28"><span>fedisport</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="{{ "servers/" | relURL }}">Servers</a>
+      <a href="{{ "run-a-server/" | relURL }}">Run a server</a>
+      <a href="{{ site.Params.docs }}">Docs</a>
+      <a href="{{ "faq/" | relURL }}">FAQ</a>
+      <a class="nav-discord" href="{{ site.Params.discord }}" rel="noopener">Discord</a>
+      {{ with site.Params.donate }}<a class="btn btn-small btn-warm" href="{{ . }}" rel="noopener">Donate</a>{{ end }}
+    </nav>
+  </div>
+</header>

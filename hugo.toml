@@ -1,0 +1,17 @@
+baseURL = "https://joinfedisport.org/"
+languageCode = "en"
+title = "Fedisport"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+enableRobotsTXT = true
+
+[params]
+description = "A training log on your own server: your activities and routes stay yours, and you share them with friends anywhere on the fediverse."
+api = "https://api.joinfedisport.org"
+docs = "https://docs.fedisport.org"
+source = "https://github.com/oculos/fedisport"
+discord = "https://discord.gg/MRva9wBr8S"
+# where donations go (Liberapay, Open Collective, GitHub Sponsors…); empty hides the buttons
+donate = ""
+
+[markup.goldmark.renderer]
+unsafe = false

@@ -1,0 +1,120 @@
+{{ define "main" }}
+<section class="hero">
+  <svg class="hero-route" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path class="r1" d="M-40 420 C 120 380, 180 250, 320 270 S 520 430, 660 360 S 820 120, 960 160 S 1140 300, 1260 220" />
+    <path class="r2" d="M-40 470 C 160 460, 260 380, 420 400 S 640 500, 800 440 S 1000 320, 1260 360" />
+  </svg>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="pill"><span class="dot" aria-hidden="true"></span> Early days: new servers are opening slowly</p>
+      <h1>Your training log.<br><span class="accent">Your server.</span><br>Friends everywhere.</h1>
+      <p class="lede">Fedisport keeps your runs, rides and swims on a server you or your club control. Your routes and heart rate stay home; your achievements travel the fediverse, to friends on Mastodon and on other Fedisport servers.</p>
+      <div class="cta">
+        <a class="btn" href="{{ "servers/" | relURL }}">Find a server</a>
+        <a class="btn btn-quiet" href="{{ "run-a-server/" | relURL }}">Run your own</a>
+      </div>
+      <p class="hero-note">Free and open source · no ads, no tracking, no subscription</p>
+    </div>
+    <div class="hero-shots" aria-label="An interval run on Fedisport">
+      <picture class="shot shot-desktop">
+        <source srcset="{{ "img/hero-dark.webp" | relURL }}" media="(prefers-color-scheme: dark)">
+        <img src="{{ "img/hero-desktop.webp" | relURL }}" alt="An activity page: a 15 km interval run in Oslo, with distance, time, pace and a route coloured by pace, its start and finish hidden" width="880" height="1005">
+      </picture>
+      <img class="shot shot-phone" src="{{ "img/hero-phone.webp" | relURL }}" alt="The same run on a phone, with elevation and pace charts and laps" width="500" height="1500" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="band band-numbers" aria-label="Fedisport today">
+  <div class="wrap numbers">
+    <div><strong id="n-servers">2</strong><span>servers in the network</span></div>
+    <div><strong>.fit .gpx .tcx</strong><span>straight from your watch</span></div>
+    <div><strong>Strava · Garmin</strong><span>bring your whole history</span></div>
+    <div><strong>ActivityPub</strong><span>talks to Mastodon and more</span></div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <p class="eyebrow">Privacy, by design</p>
+  <h2>Share the run, not where you live.</h2>
+  <div class="features">
+    <article class="feature">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      <h3>Hidden places</h3>
+      <p>Starts and finishes near your home, work or kids' school are cut from every route before anything is drawn, here or anywhere else.</p>
+    </article>
+    <article class="feature">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg>
+      <h3>Heart rate stays home</h3>
+      <p>Health data is kept only if you say yes, never leaves your server, and goes the moment you change your mind.</p>
+    </article>
+    <article class="feature">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+      <h3>You decide who sees what</h3>
+      <p>Each activity for everyone, your followers or only you, and maps for everyone, this server or only you. Approve your followers, or keep a private log.</p>
+    </article>
+    <article class="feature">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+      <h3>Yours to take</h3>
+      <p>Export everything in one zip, move to another server with your followers, or delete your account: other servers are told to delete their copies too.</p>
+    </article>
+  </div>
+</section>
+
+<section class="band band-split">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Part of the fediverse</p>
+      <h2>Your friends don't need Fedisport to cheer you on.</h2>
+      <p>Your activities go out as posts with a map picture, so people follow you from Mastodon and other fediverse apps, like and comment from there, and you see it all here. Between Fedisport servers you get the whole thing: the route on a street map, pace colours, splits.</p>
+      <ul class="ticks">
+        <li>Follow anyone on any Fedisport server</li>
+        <li>Likes and comments, both ways</li>
+        <li>Move your account, and your followers come along</li>
+      </ul>
+    </div>
+    <div class="fedi-card" aria-hidden="true">
+      <div class="post">
+        <div class="post-head"><span class="ava">F</span><div><strong>Francis</strong><small>@francis@fedisport.no</small></div></div>
+        <p><strong>Lunch Run</strong><br>🏃 15.0 km · 1:09:19 · 4:37/km<br>Intervals, 6 × 1 km. Legs are toast.</p>
+        <div class="post-map"><svg viewBox="0 0 200 90"><path d="M10 20 C 40 30, 50 70, 90 75 S 150 60, 165 40 S 185 15, 192 8"/></svg></div>
+        <div class="post-foot">♥ 12 · 💬 3 · seen from mastodon.social</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <p class="eyebrow">Everything a training log should be</p>
+  <h2>Made for people who train.</h2>
+  <div class="features features-3">
+    <article class="feature"><h3>Your year at a glance</h3><p>Distance, time and elevation by month and sport, personal bests that keep themselves up to date, and the spots you pass most.</p></article>
+    <article class="feature"><h3>Every detail of a session</h3><p>Pace-coloured routes on street maps, kilometre markers, splits, laps from your watch, charts you can scrub through, photos and notes.</p></article>
+    <article class="feature"><h3>Gear that counts itself</h3><p>Shoes, bikes and skis add up their kilometres and tell you when it's time for new ones.</p></article>
+    <article class="feature"><h3>Bring your history</h3><p>A Strava archive in one go, Garmin Connect with a personal key, or an export from another Fedisport server. Old activities don't flood your friends' timelines.</p></article>
+    <article class="feature"><h3>Safe to share</h3><p>Reports, blocks and mutes, admins who can act, server blocks that can follow trusted lists, and a careful security review.</p></article>
+    <article class="feature"><h3>Runs anywhere</h3><p>Docker compose or Kubernetes, PostgreSQL, Keycloak with passkeys. A small server is enough for a club.</p></article>
+  </div>
+</section>
+
+<section class="band band-cta">
+  <div class="wrap cta-grid">
+    <div>
+      <h2>Run a server for your club, your family, your town.</h2>
+      <p>New servers are welcome. Join the network to hear about releases and security fixes, and to be listed here.</p>
+    </div>
+    <div class="cta">
+      <a class="btn btn-light" href="{{ "run-a-server/" | relURL }}">How to run a server</a>
+      <a class="btn btn-outline" href="{{ site.Params.discord }}" rel="noopener">Talk to us on Discord</a>
+      {{ with site.Params.donate }}<a class="btn btn-warm" href="{{ . }}" rel="noopener">Support the project</a>{{ end }}
+    </div>
+  </div>
+</section>
+
+<section class="wrap section narrow-section">
+  <p class="eyebrow">Why so few servers?</p>
+  <h2>We're starting slowly, on purpose.</h2>
+  <p>A training log knows where you go and how your heart beats. Before the first servers open to everyone, we want the protections to be proven: against spam sign-ups, against abuse, and against mistakes that would show more than you chose. So for now, the servers grow by invitation. <a href="{{ "why-careful/" | relURL }}">Read why</a>.</p>
+</section>
+{{ end }}
+{{ define "scripts" }}{{ $js := resources.Get "js/servers.js" | minify | fingerprint }}<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>{{ end }}
