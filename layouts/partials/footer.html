@@ -8,6 +8,7 @@
       <a href="{{ "servers/" | relURL }}">Servers</a>
       <a href="{{ "why-careful/" | relURL }}">Why we start slowly</a>
       <a href="{{ "faq/" | relURL }}">FAQ</a>
+      {{ if where site.RegularPages "Section" "blog" }}<a href="{{ "blog/" | relURL }}">Blog</a>{{ end }}
     </nav>
     <nav aria-label="Build"><strong>Build</strong>
       <a href="{{ "run-a-server/" | relURL }}">Run a server</a>

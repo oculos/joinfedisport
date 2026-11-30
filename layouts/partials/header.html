@@ -6,6 +6,7 @@
       <a href="{{ "run-a-server/" | relURL }}">Run a server</a>
       <a href="{{ site.Params.docs }}">Docs</a>
       <a href="{{ "faq/" | relURL }}">FAQ</a>
+      {{ if where site.RegularPages "Section" "blog" }}<a href="{{ "blog/" | relURL }}">Blog</a>{{ end }}
       <a class="nav-discord" href="{{ site.Params.discord }}" rel="noopener">Discord</a>
       {{ with site.Params.donate }}<a class="btn btn-small btn-warm" href="{{ . }}" rel="noopener">Donate</a>{{ end }}
     </nav>

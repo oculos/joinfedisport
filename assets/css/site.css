@@ -160,3 +160,14 @@ body { overflow-x: clip; }
 /* short pages: the footer at the bottom of the window, not mid-screen */
 body { min-height: 100vh; display: flex; flex-direction: column; }
 main { flex: 1 0 auto; }
+
+/* blog */
+.posts { display: grid; gap: 1rem; margin-top: 1.5rem; }
+.post-card { display: grid; gap: .3rem; padding: 1.3rem 1.4rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--ink); transition: transform .2s, box-shadow .2s; }
+.post-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.post-card time { color: var(--ink-3); font-size: .85rem; }
+.post-card strong { font-size: 1.25rem; letter-spacing: -.02em; }
+.post-card span { color: var(--ink-2); }
+.post-meta { color: var(--ink-3); margin-top: -.6rem; margin-bottom: 2rem; }
+.post-page p { font-size: 1.08rem; }
+.post-page .eyebrow a { color: inherit; text-decoration: none; }
