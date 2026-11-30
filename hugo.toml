@@ -11,7 +11,7 @@ docs = "https://docs.fedisport.org"
 source = "https://github.com/oculos/fedisport"
 discord = "https://discord.gg/MRva9wBr8S"
 # where donations go (Liberapay, Open Collective, GitHub Sponsors…); empty hides the buttons
-donate = ""
+donate = "https://ko-fi.com/fedisport"
 
 [markup.goldmark.renderer]
 unsafe = false
