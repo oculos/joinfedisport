@@ -16,14 +16,26 @@ description: "What it takes to run a Fedisport server, and how to start."
 
 ## Start
 
+With **Docker compose**:
+
 ```sh
 docker run --rm ghcr.io/oculos/fedisport fedisport new-env --domain run.example --name "Run Club" > .env
 docker compose up -d
 docker compose exec web fedisport invite --note me     # the first account becomes admin
 ```
 
-The [installation guide](https://docs.fedisport.org/admin/install/) goes through it step
-by step: the settings, Keycloak, email, backups and upgrades.
+On **Kubernetes**, Fedisport comes with a kustomize base: copy the example overlay, make
+the secrets from the same `new-env` file, set your storage and ingress, and apply.
+
+```sh
+cp -r fedisport/examples/kubernetes my-fedisport && cd my-fedisport
+sh make-secrets.sh .env fedisport
+kubectl apply -k .
+```
+
+The guides go through it step by step, [with compose](https://docs.fedisport.org/admin/install/)
+or [on Kubernetes](https://docs.fedisport.org/admin/kubernetes/): the settings, Keycloak,
+email, backups and upgrades. fedisport.no and fedisport.eu run on exactly these templates.
 
 ## Then
 

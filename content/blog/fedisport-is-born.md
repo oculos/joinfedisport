@@ -3,7 +3,7 @@ title: "Fedisport is born"
 date: 2026-11-30
 author: "Francis"
 description: "Why I built a training log that's yours: open source, on the fediverse, and careful with what it knows about you."
-draft: true
+draft: false
 ---
 
 Dear friends,
