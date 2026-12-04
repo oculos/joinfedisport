@@ -6,7 +6,7 @@ description: "Common questions about Fedisport."
 
 ## Is it free?
 
-Yes. Fedisport is free and open-source software (MIT licence). Servers are run by people
+Yes. Fedisport is free and open-source software (GNU AGPL, version 3). Servers are run by people
 and groups, each deciding how they pay for it. There are no ads, no tracking and no
 subscription in Fedisport itself.
 
