@@ -57,10 +57,8 @@ random token.
   yours and is shared the way you chose when connecting. What happens there is in that
   server's own privacy notice: [fedisport.no](https://fedisport.no/terms),
   [fedisport.eu](https://fedisport.eu/terms).
-- **Hosting:** none. Everything runs on our own servers in our own rack at the
-  University of Oslo, in Norway. The university provides space, power and the network
-  connection; it doesn't run the servers, and traffic is encrypted until it reaches
-  them.
+- **Hosting:** none. Everything runs on our own servers in Norway, which we operate
+  ourselves. Traffic is encrypted until it reaches them.
 - No one else. Garmin data is **not sold**, not shared with anyone for their own use,
   not used for advertising or profiling, and **not processed by AI systems** or used
   to train, evaluate or improve them.
